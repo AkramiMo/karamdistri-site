@@ -1,0 +1,140 @@
+{
+  "palette": {
+    "image": "images/Palette.png",
+    "description": "Notre gamme complète d'olives marocaines présentée sur palette"
+  },
+  "produits": [
+    {
+      "code": "OVE",
+      "nom": "Olive Verte Entière",
+      "nomComplet": "Olives Vertes Entières Marocaines",
+      "categorie": "vertes",
+      "image": "images/OVE.png",
+      "description": "Récoltées avant maturité pour garantir une texture ferme et croquante, nos olives vertes marocaines sont soigneusement sélectionnées et conservées en saumure afin de préserver leur goût authentique."
+    },
+    {
+      "code": "OTR",
+      "nom": "Olive Tournante Rouge",
+      "nomComplet": "Olives Rouges Entières",
+      "categorie": "rouges",
+      "image": "images/OTR.jpg",
+      "description": "Récoltées à mi-maturité, nos olives rouges entières offrent un équilibre parfait entre la fraîcheur des olives vertes et la douceur des olives noires. Leur saveur délicatement fruitée en fait un produit d'exception. Soigneusement sélectionnées et conservées en saumure, elles accompagnent parfaitement salades, tajines..."
+    },
+    {
+      "code": "NFG",
+      "nom": "Olive Noire Façon Grèce",
+      "nomComplet": "Olives Noires Façon Grèce",
+      "categorie": "noires",
+      "image": "images/ONFG.png",
+      "description": "Élaborées selon la méthode traditionnelle « façon grecque », nos olives noires sont naturellement maturées afin de développer une saveur riche et intense."
+    },
+    {
+      "code": "ONSS",
+      "nom": "Olive Noire Sel Sec",
+      "nomComplet": "Olives Noires Sel Sec (Beldi)",
+      "categorie": "noires",
+      "image": "images/ONSS.png",
+      "description": "Sélectionnées avec soin et préparées selon une méthode traditionnelle de salage à sec, nos olives noires développent une saveur intense et authentique. Leur chair charnue, légèrement ridée et riche en arômes en fait un produit de caractère."
+    },
+    {
+      "code": "OVCktM",
+      "nom": "Olive Verte Cocktail Marinée",
+      "nomComplet": "Olives Cocktail Marinées",
+      "categorie": "cocktail",
+      "image": "images/OVCtM.png",
+      "description": "Mélange d'olives et de légumes marinés dans une sauce piquante, alliant fraîcheur, croquant et saveurs authentiques."
+    },
+    {
+      "code": "OVR",
+      "nom": "Olive Verte Rondelle",
+      "nomComplet": "Olives Vertes en Rondelles",
+      "categorie": "vertes",
+      "image": "images/OVR.png",
+      "description": "Olives vertes dénoyautées et tranchées en rondelles, offrant une texture croquante et une saveur authentique. Prêtes à l'emploi pour toutes vos recettes."
+    },
+    {
+      "code": "OVD",
+      "nom": "Olive Verte Dénoyautée",
+      "nomComplet": "Olives Vertes Dénoyautées",
+      "categorie": "vertes",
+      "image": "images/OVD.png",
+      "description": "Olives vertes soigneusement dénoyautées, prêtes à l'emploi pour vos salades, pizzas et plats cuisinés. Texture ferme et saveur authentique."
+    },
+    {
+      "code": "OVCaB",
+      "nom": "Olive Verte Cassée Beurette",
+      "nomComplet": "Olives Vertes Cassées Beurette",
+      "categorie": "vertes",
+      "image": "images/OVCaB.png",
+      "description": "Olives vertes cassées et marinées selon la tradition marocaine, avec une texture tendre et un goût légèrement amer très apprécié."
+    },
+    {
+      "code": "OVCaBC",
+      "nom": "Olive Verte Cassée Beurette Citron",
+      "nomComplet": "Olives Vertes Cassées Beurette au Citron",
+      "categorie": "vertes",
+      "image": "images/OVCaBC.png",
+      "description": "Olives vertes cassées marinées avec du citron confit, offrant une saveur acidulée et rafraîchissante typiquement marocaine."
+    },
+    {
+      "code": "ONFGD",
+      "nom": "Olive Noire Façon Grèce Dénoyautée",
+      "nomComplet": "Olives Noires Façon Grèce Dénoyautées",
+      "categorie": "noires",
+      "image": "images/ONFGD.png",
+      "description": "Olives noires façon grecque dénoyautées, prêtes à l'emploi avec leur saveur riche et intense caractéristique."
+    },
+    {
+      "code": "ONR",
+      "nom": "Olive Noire Rondelle",
+      "nomComplet": "Olives Noires en Rondelles",
+      "categorie": "noires",
+      "image": "images/ONR.png",
+      "description": "Olives noires dénoyautées et tranchées en rondelles, idéales pour pizzas, salades et plats méditerranéens."
+    }
+  ],
+  "autresProduits": [
+    {
+      "code": "Cor",
+      "nom": "Cornichons au Vinaigre",
+      "categorie": "legumes",
+      "image": "images/Cor.png"
+    },
+    {
+      "code": "Ctr",
+      "nom": "Citrons Confits",
+      "categorie": "legumes",
+      "image": "images/Ctr.jpg"
+    },
+    {
+      "code": "Hr",
+      "nom": "Harissa Rouge",
+      "categorie": "sauces",
+      "image": "images/Hr.png"
+    },
+    {
+      "code": "Ail",
+      "nom": "Ail Mariné",
+      "categorie": "legumes",
+      "image": "images/Ail.png"
+    },
+    {
+      "code": "Oig",
+      "nom": "Oignons Marinés",
+      "categorie": "legumes",
+      "image": "images/Oignion.png"
+    },
+    {
+      "code": "Pim",
+      "nom": "Piments Marinés",
+      "categorie": "legumes",
+      "image": "images/Pim.png"
+    },
+    {
+      "code": "CPR",
+      "nom": "Câpres au Vinaigre",
+      "categorie": "legumes",
+      "image": "images/CPR.png"
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KaramDistri - Découvrez notre gamme d'olives naturelles du Maroc : olives vertes, olives noires, harissa et plus encore. Qualité supérieure garantie.">
+    <meta name="keywords" content="olives, Maroc, olives vertes, olives noires, harissa, naturel, achat olives">
+    <title>Nos Produits - Karam | KaramDistri</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo-karam.jpeg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <img src="images/logo-karam.jpeg" alt="Karam Logo" class="logo-img">
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html" class="active">Produits</a></li>
+                    <li><a href="devis.html">Devis</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20olives" class="btn btn-whatsapp" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Commander
+                    </a>
+                </div>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span>/</span>
+                <span>Produits</span>
+            </div>
+            <h1 class="page-header-title">Nos Produits</h1>
+            <p class="page-header-description">
+                Découvrez notre sélection d'olives naturelles et de spécialités marocaines, préparées avec soin selon les recettes traditionnelles.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="produits-page">
+        <div class="container">
+            <!-- Filter -->
+            <div class="produits-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="vertes">Olives Vertes</button>
+                <button class="filter-btn" data-filter="noires">Olives Noires</button>
+                <button class="filter-btn" data-filter="cocktail">Olives Cocktail</button>
+                <button class="filter-btn" data-filter="rouges">Olives Rouges</button>
+                <button class="filter-btn" data-filter="sauces">Sauces</button>
+                <button class="filter-btn" data-filter="legumes">Légumes</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="produits-grid">
+
+                <!-- ========== OLIVES VERTES ========== -->
+
+                <!-- OVE - Olive Verte Entière -->
+                <article class="produit-card" data-category="vertes" data-code="OVE">
+                    <div class="produit-image">
+                        <img src="images/OVE.png" alt="Olive Verte Entière" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Entière</h3>
+                        <p class="produit-description">Récoltées avant maturité pour garantir une texture ferme et croquante, nos olives vertes marocaines sont soigneusement sélectionnées et conservées en saumure.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Vertes%20Enti%C3%A8res" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OVR - Olive Verte Rondelle -->
+                <article class="produit-card" data-category="vertes" data-code="OVR">
+                    <div class="produit-image">
+                        <img src="images/OVR.png" alt="Olive Verte Rondelle" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Rondelle</h3>
+                        <p class="produit-description">Olives vertes dénoyautées et tranchées en rondelles, offrant une texture croquante et une saveur authentique. Prêtes à l'emploi pour toutes vos recettes.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Vertes%20Rondelles" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OVD - Olive Verte Dénoyautée -->
+                <article class="produit-card" data-category="vertes" data-code="OVD">
+                    <div class="produit-image">
+                        <img src="images/OVD.png" alt="Olive Verte Dénoyautée" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Dénoyautée</h3>
+                        <p class="produit-description">Olives vertes soigneusement dénoyautées, prêtes à l'emploi pour vos salades, pizzas et plats cuisinés. Texture ferme et saveur authentique.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Vertes%20D%C3%A9noyaut%C3%A9es" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OVCaB - Olive Verte Cassée Beldi -->
+                <article class="produit-card" data-category="vertes" data-code="OVCaB">
+                    <div class="produit-image">
+                        <img src="images/OVCaB.png" alt="Olive Verte Cassée Beldi" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Cassée Beldi</h3>
+                        <p class="produit-description">Olives vertes cassées et marinées selon la tradition marocaine, avec une texture tendre et un goût légèrement amer très apprécié.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Vertes%20Cass%C3%A9es%20Beldi" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OVCaBC - Olive Verte Cassée Beldi au Citron -->
+                <article class="produit-card" data-category="vertes" data-code="OVCaBC">
+                    <div class="produit-image">
+                        <img src="images/OVCaBC.png" alt="Olive Verte Cassée Beldi au Citron" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Cassée Beldi au Citron</h3>
+                        <p class="produit-description">Olives vertes cassées marinées avec du citron confit, offrant une saveur acidulée et rafraîchissante typiquement marocaine.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Vertes%20Cass%C3%A9es%20Beldi%20au%20Citron" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ========== OLIVES NOIRES ========== -->
+
+                <!-- ONFG - Olive Noire Façon Grèce -->
+                <article class="produit-card" data-category="noires" data-code="ONFG">
+                    <div class="produit-image">
+                        <img src="images/ONFG.png" alt="Olive Noire Façon Grèce" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Noire Façon Grèce</h3>
+                        <p class="produit-description">Élaborées selon la méthode traditionnelle « façon grecque », nos olives noires sont naturellement maturées afin de développer une saveur riche et intense.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Noires%20Fa%C3%A7on%20Gr%C3%A8ce" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ONFGD - Olive Noire Façon Grèce Dénoyautée -->
+                <article class="produit-card" data-category="noires" data-code="ONFGD">
+                    <div class="produit-image">
+                        <img src="images/ONFGD.png" alt="Olive Noire Façon Grèce Dénoyautée" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Noire Façon Grèce Dénoyautée</h3>
+                        <p class="produit-description">Olives noires façon grecque dénoyautées, prêtes à l'emploi avec leur saveur riche et intense caractéristique.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Noires%20Fa%C3%A7on%20Gr%C3%A8ce%20D%C3%A9noyaut%C3%A9es" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ONSS - Olive Noire Sel Sec (Beldi) -->
+                <article class="produit-card" data-category="noires" data-code="ONSS">
+                    <div class="produit-image">
+                        <img src="images/ONSS.png" alt="Olive Noire Sel Sec Beldi" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Noire Sel Sec (Beldi)</h3>
+                        <p class="produit-description">Sélectionnées avec soin et préparées selon une méthode traditionnelle de salage à sec, nos olives noires développent une saveur intense et authentique.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Noires%20Sel%20Sec%20Beldi" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ONR - Olive Noire Rondelle -->
+                <article class="produit-card" data-category="noires" data-code="ONR">
+                    <div class="produit-image">
+                        <img src="images/ONR.png" alt="Olive Noire Rondelle" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Noire Rondelle</h3>
+                        <p class="produit-description">Olives noires dénoyautées et tranchées en rondelles, idéales pour pizzas, salades et plats méditerranéens.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Noires%20Rondelles" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ========== OLIVES COCKTAIL ========== -->
+
+                <!-- OVCKtM - Olive Verte Cocktail Marinée -->
+                <article class="produit-card" data-category="cocktail" data-code="OVCktM">
+                    <div class="produit-image">
+                        <img src="images/OVCtM.png" alt="Olive Verte Cocktail Marinée" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Verte Cocktail Marinée</h3>
+                        <p class="produit-description">Mélange d'olives et de légumes marinés dans une sauce piquante, alliant fraîcheur, croquant et saveurs authentiques.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Cocktail%20Marin%C3%A9es" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ========== OLIVES ROUGES ========== -->
+
+                <!-- OTR - Olive Tournante Rouge -->
+                <article class="produit-card" data-category="rouges" data-code="OTR">
+                    <div class="produit-image">
+                        <img src="images/OTR.jpg" alt="Olive Tournante Rouge" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Olive Tournante Rouge</h3>
+                        <p class="produit-description">Récoltées à mi-maturité, nos olives rouges entières offrent un équilibre parfait entre la fraîcheur des olives vertes et la douceur des olives noires.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Olives%20Tournantes%20Rouges" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ========== SAUCES ========== -->
+
+                <!-- Hr - Harissa -->
+                <article class="produit-card" data-category="sauces" data-code="Hr">
+                    <div class="produit-image">
+                        <img src="images/Hr.png" alt="Harissa Rouge" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Harissa</h3>
+                        <p class="produit-description">Harissa artisanale préparée avec des piments rouges séchés et huile d'olive pure. Saveur intense et authentique.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20de%20la%20Harissa" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- HrD - Harissa Douce -->
+                <article class="produit-card" data-category="sauces" data-code="HrD">
+                    <div class="produit-image">
+                        <img src="images/Hr.png" alt="Harissa Douce" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Harissa Douce</h3>
+                        <p class="produit-description">Version douce de notre harissa traditionnelle, idéale pour ceux qui préfèrent une saveur moins piquante.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20de%20la%20Harissa%20Douce" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ========== LÉGUMES ========== -->
+
+                <!-- Cor - Cornichons -->
+                <article class="produit-card" data-category="legumes" data-code="Cor">
+                    <div class="produit-image">
+                        <img src="images/Cor.png" alt="Cornichons au Vinaigre" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Cornichons au Vinaigre</h3>
+                        <p class="produit-description">Cornichons croquants marinés au vinaigre, parfaits pour accompagner vos plats et sandwichs.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Cornichons" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ctr - Citrons Confits -->
+                <article class="produit-card" data-category="legumes" data-code="Ctr">
+                    <div class="produit-image">
+                        <img src="images/Ctr.jpg" alt="Citrons Confits" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Citrons Confits</h3>
+                        <p class="produit-description">Citrons confits au sel selon la tradition marocaine, indispensables pour les tajines et plats orientaux.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Citrons%20Confits" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CPR - Câpres -->
+                <article class="produit-card" data-category="legumes" data-code="CPR">
+                    <div class="produit-image">
+                        <img src="images/CPR.png" alt="Câpres au Vinaigre" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Câpres au Vinaigre</h3>
+                        <p class="produit-description">Câpres de qualité marinées au vinaigre, parfaites pour relever vos plats méditerranéens.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20C%C3%A2pres" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ail -->
+                <article class="produit-card" data-category="legumes" data-code="Ail">
+                    <div class="produit-image">
+                        <img src="images/Ail.png" alt="Ail Mariné" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Ail Mariné</h3>
+                        <p class="produit-description">Gousses d'ail marinées, prêtes à l'emploi pour agrémenter vos plats.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20de%20l%27Ail%20Marin%C3%A9" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Oig - Oignons -->
+                <article class="produit-card" data-category="legumes" data-code="Oig">
+                    <div class="produit-image">
+                        <img src="images/Oignion.png" alt="Oignons Marinés" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Oignons Marinés</h3>
+                        <p class="produit-description">Oignons marinés au vinaigre, croquants et savoureux pour accompagner vos plats.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Oignons%20Marin%C3%A9s" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Pim - Piments -->
+                <article class="produit-card" data-category="legumes" data-code="Pim">
+                    <div class="produit-image">
+                        <img src="images/Pim.png" alt="Piments Marinés" loading="lazy">
+                    </div>
+                    <div class="produit-content">
+                        <h3 class="produit-name">Piments Marinés</h3>
+                        <p class="produit-description">Piments marinés au vinaigre, pour ajouter du piquant à vos repas.</p>
+                        <div class="produit-footer">
+                            <span class="produit-price">-- DH <span>/ 5kg</span></span>
+                            <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20Piments%20Marin%C3%A9s" class="btn btn-whatsapp produit-btn" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Commander
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Produit -->
+    <div class="modal-produit" id="modalProduit">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-image">
+                <img src="" alt="" id="modalImage">
+            </div>
+            <div class="modal-info">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-description" id="modalDescription"></p>
+                <div class="modal-price" id="modalPrice"></div>
+                <a href="#" class="btn btn-whatsapp modal-btn" id="modalWhatsapp" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Commander sur WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo-karam.jpeg" alt="Karam Logo" class="logo-img" style="height: 60px; width: auto;">
+                    </a>
+                    <p>Des olives naturelles de qualité supérieure, directement des oliveraies marocaines à votre table.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="devis.html">Demande de Devis</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+212667797573">+212 6 67 79 75 73</a></li>
+                        <li><a href="https://wa.me/212658559491">WhatsApp</a></li>
+                        <li><a href="mailto:contact@karamdistri.ma">contact@karamdistri.ma</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KaramDistri. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton WhatsApp Flottant -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20des%20informations%20sur%20vos%20produits" target="_blank" aria-label="Contacter sur WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

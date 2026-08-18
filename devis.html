@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demandez un devis gratuit pour vos olives et produits marocains. Réponse rapide et personnalisée pour professionnels et particuliers.">
+    <meta name="keywords" content="devis olives, devis grossiste olives, prix olives Maroc, commande olives">
+    <title>Demande de Devis - Karam | KaramDistri</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo-karam.jpeg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <img src="images/logo-karam.jpeg" alt="Karam Logo" class="logo-img">
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="devis.html" class="active">Devis</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-cta">
+                    <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20commander%20des%20olives" class="btn btn-whatsapp" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Commander
+                    </a>
+                </div>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Accueil</a>
+                <span>/</span>
+                <span>Demande de Devis</span>
+            </div>
+            <h1 class="page-header-title">Demande de Devis</h1>
+            <p class="page-header-description">
+                Remplissez le formulaire ci-dessous pour recevoir un devis personnalisé. Nous vous répondrons dans les plus brefs délais.
+            </p>
+        </div>
+    </section>
+
+    <!-- Devis Section -->
+    <section class="devis-page">
+        <div class="container">
+            <div class="devis-grid">
+                <!-- Formulaire de Devis -->
+                <div class="devis-form-container">
+                    <form class="devis-form" id="devisForm">
+                        <!-- Informations Client -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                                    <circle cx="12" cy="7" r="4"/>
+                                </svg>
+                                Vos informations
+                            </h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom">Nom complet <span class="required">*</span></label>
+                                    <input type="text" id="nom" name="nom" required placeholder="Votre nom">
+                                </div>
+                                <div class="form-group">
+                                    <label for="entreprise">Entreprise / Société</label>
+                                    <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre entreprise (optionnel)">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="telephone">Téléphone <span class="required">*</span></label>
+                                    <input type="tel" id="telephone" name="telephone" required placeholder="+212 6 67 79 75 73">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ville">Ville / Région</label>
+                                <input type="text" id="ville" name="ville" placeholder="Votre ville">
+                            </div>
+                        </div>
+
+                        <!-- Type de client -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                    <path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/>
+                                </svg>
+                                Type de client
+                            </h3>
+
+                            <div class="form-radio-group">
+                                <label class="radio-card">
+                                    <input type="radio" name="typeClient" value="particulier" checked>
+                                    <span class="radio-card-content">
+                                        <span class="radio-card-title">Particulier</span>
+                                        <span class="radio-card-desc">Usage personnel</span>
+                                    </span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="typeClient" value="professionnel">
+                                    <span class="radio-card-content">
+                                        <span class="radio-card-title">Professionnel</span>
+                                        <span class="radio-card-desc">Restaurant, épicerie, etc.</span>
+                                    </span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="typeClient" value="grossiste">
+                                    <span class="radio-card-content">
+                                        <span class="radio-card-title">Grossiste</span>
+                                        <span class="radio-card-desc">Grandes quantités</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Sélection des Produits -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <ellipse cx="12" cy="12" rx="6" ry="9"/>
+                                    <circle cx="12" cy="8" r="2"/>
+                                </svg>
+                                Sélection des produits
+                            </h3>
+                            <p class="form-section-desc">Cochez les produits souhaités et indiquez les quantités</p>
+
+                            <div class="produits-selection">
+                                <!-- Olives Vertes -->
+                                <div class="produit-category">
+                                    <h4>Olives Vertes</h4>
+                                    <div class="produit-checkbox-group">
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="OVE">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Verte Entière</span>
+                                                <input type="number" class="quantity-input" name="qty_OVE" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="OVR">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Verte Rondelle</span>
+                                                <input type="number" class="quantity-input" name="qty_OVR" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="OVC">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Verte Cassée</span>
+                                                <input type="number" class="quantity-input" name="qty_OVC" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Olives Noires -->
+                                <div class="produit-category">
+                                    <h4>Olives Noires</h4>
+                                    <div class="produit-checkbox-group">
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="NFG">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Noire Façon Grèce</span>
+                                                <input type="number" class="quantity-input" name="qty_NFG" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="ONSS">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Noire Sel Sec (Beldi)</span>
+                                                <input type="number" class="quantity-input" name="qty_ONSS" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Olives Rouges -->
+                                <div class="produit-category">
+                                    <h4>Olives Rouges</h4>
+                                    <div class="produit-checkbox-group">
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="OTR">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Tournante Rouge</span>
+                                                <input type="number" class="quantity-input" name="qty_OTR" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Olives Cocktail -->
+                                <div class="produit-category">
+                                    <h4>Olives Cocktail</h4>
+                                    <div class="produit-checkbox-group">
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="OVCktM">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Olive Verte Cocktail Marinée</span>
+                                                <input type="number" class="quantity-input" name="qty_OVCktM" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Autres Produits -->
+                                <div class="produit-category">
+                                    <h4>Autres Produits</h4>
+                                    <div class="produit-checkbox-group">
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="Hr">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Harissa Rouge</span>
+                                                <input type="number" class="quantity-input" name="qty_Hr" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="Cor">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Cornichons au Vinaigre</span>
+                                                <input type="number" class="quantity-input" name="qty_Cor" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                        <label class="produit-checkbox">
+                                            <input type="checkbox" name="produits" value="Ctr">
+                                            <span class="checkbox-content">
+                                                <span class="checkbox-name">Citrons Confits</span>
+                                                <input type="number" class="quantity-input" name="qty_Ctr" min="1" placeholder="Kg">
+                                            </span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message complémentaire -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                                </svg>
+                                Informations complémentaires
+                            </h3>
+
+                            <div class="form-group">
+                                <label for="message">Message / Précisions</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Précisez vos besoins : conditionnement souhaité, fréquence de livraison, questions particulières..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="delai">Délai souhaité</label>
+                                <select id="delai" name="delai">
+                                    <option value="">Sélectionnez un délai</option>
+                                    <option value="urgent">Urgent (sous 48h)</option>
+                                    <option value="1semaine">Sous 1 semaine</option>
+                                    <option value="2semaines">Sous 2 semaines</option>
+                                    <option value="1mois">Sous 1 mois</option>
+                                    <option value="flexible">Flexible</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Bouton d'envoi -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"/>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                </svg>
+                                Envoyer ma demande de devis
+                            </button>
+                            <p class="form-note">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <line x1="12" y1="16" x2="12" y2="12"/>
+                                    <line x1="12" y1="8" x2="12.01" y2="8"/>
+                                </svg>
+                                Réponse sous 24h ouvrées
+                            </p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sidebar Info -->
+                <div class="devis-sidebar">
+                    <div class="sidebar-card">
+                        <div class="sidebar-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <h4>Devis Gratuit</h4>
+                        <p>Recevez un devis personnalisé sans engagement de votre part.</p>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <h4>Réponse Rapide</h4>
+                        <p>Notre équipe vous répond sous 24h maximum.</p>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <div class="sidebar-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="3" width="15" height="13"/>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                <circle cx="5.5" cy="18.5" r="2.5"/>
+                                <circle cx="18.5" cy="18.5" r="2.5"/>
+                            </svg>
+                        </div>
+                        <h4>Livraison Maroc</h4>
+                        <p>Livraison dans tout le Maroc pour les professionnels.</p>
+                    </div>
+
+                    <div class="sidebar-card highlight">
+                        <h4>Besoin d'aide ?</h4>
+                        <p>Contactez-nous directement par WhatsApp pour une réponse immédiate.</p>
+                        <a href="https://wa.me/212658559491?text=Bonjour,%20je%20souhaite%20un%20devis%20pour%20des%20olives" class="btn btn-whatsapp" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo-karam.jpeg" alt="Karam Logo" class="logo-img">
+                    </a>
+                    <p>Distributeur d'olives naturelles et de spécialités marocaines depuis des générations.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Nos Produits</a></li>
+                        <li><a href="devis.html">Demande de Devis</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Nos Produits</h4>
+                    <ul>
+                        <li><a href="produits.html#noires">Olives Noires</a></li>
+                        <li><a href="produits.html#vertes">Olives Vertes</a></li>
+                        <li><a href="produits.html#rouges">Olives Rouges</a></li>
+                        <li><a href="produits.html#sauces">Harissa</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>
+                        <a href="tel:+212667797573">+212 6 67 79 75 73</a>
+                    </p>
+                    <p>
+                        <a href="mailto:contact@KaramDistri.ma">contact@KaramDistri.ma</a>
+                    </p>
+                    <p>Région de Fès, Maroc</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Karam - KaramDistri. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Gestion du formulaire de devis
+        document.getElementById('devisForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Récupérer les données du formulaire
+            const formData = new FormData(this);
+            const nom = formData.get('nom');
+            const telephone = formData.get('telephone');
+            const email = formData.get('email');
+            const entreprise = formData.get('entreprise');
+            const ville = formData.get('ville');
+            const typeClient = formData.get('typeClient');
+            const message = formData.get('message');
+            const delai = formData.get('delai');
+
+            // Récupérer les produits sélectionnés
+            const produits = [];
+            document.querySelectorAll('input[name="produits"]:checked').forEach(checkbox => {
+                const qtyInput = document.querySelector(`input[name="qty_${checkbox.value}"]`);
+                const qty = qtyInput ? qtyInput.value : '';
+                produits.push(`${checkbox.parentElement.querySelector('.checkbox-name').textContent}${qty ? ' (' + qty + ' kg)' : ''}`);
+            });
+
+            // Construire le contenu de l'email
+            let emailSubject = `Demande de devis - ${nom}`;
+            let emailBody = `DEMANDE DE DEVIS\n\n`;
+            emailBody += `Client: ${nom}\n`;
+            if (entreprise) emailBody += `Entreprise: ${entreprise}\n`;
+            emailBody += `Type: ${typeClient}\n`;
+            emailBody += `Téléphone: ${telephone}\n`;
+            emailBody += `Email: ${email}\n`;
+            if (ville) emailBody += `Ville: ${ville}\n`;
+            emailBody += `\nProduits demandés:\n`;
+            produits.forEach(p => {
+                emailBody += `- ${p}\n`;
+            });
+            if (delai) emailBody += `\nDélai souhaité: ${delai}\n`;
+            if (message) emailBody += `\nMessage: ${message}`;
+
+            // Ouvrir le client email avec les données pré-remplies
+            const mailtoLink = `mailto:contact@KaramDistri.ma?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+            window.location.href = mailtoLink;
+        });
+
+        // Activer/désactiver les champs de quantité selon les checkboxes
+        document.querySelectorAll('input[name="produits"]').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const qtyInput = this.parentElement.querySelector('.quantity-input');
+                if (qtyInput) {
+                    qtyInput.disabled = !this.checked;
+                    if (this.checked) {
+                        qtyInput.focus();
+                    } else {
+                        qtyInput.value = '';
+                    }
+                }
+            });
+        });
+
+        // Désactiver les champs de quantité au chargement
+        document.querySelectorAll('.quantity-input').forEach(input => {
+            input.disabled = true;
+        });
+    </script>
+</body>
+</html>
