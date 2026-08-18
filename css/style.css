@@ -2008,3 +2008,41 @@ ul {
         min-width: auto;
     }
 }
+
+/* =============================================
+   ANIMATIONS AU SCROLL (sans clignotement)
+   ============================================= */
+
+/* État initial - éléments cachés */
+.avantage-card,
+.produit-card,
+.temoignage-card,
+.value-card,
+.timeline-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* État animé - éléments visibles */
+.avantage-card.animate-in,
+.produit-card.animate-in,
+.temoignage-card.animate-in,
+.value-card.animate-in,
+.timeline-item.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fallback si JavaScript désactivé */
+@media (prefers-reduced-motion: reduce) {
+    .avantage-card,
+    .produit-card,
+    .temoignage-card,
+    .value-card,
+    .timeline-item {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

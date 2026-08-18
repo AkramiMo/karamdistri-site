@@ -252,25 +252,12 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, observerOptions);
 
-    // Observer les éléments à animer
+    // Observer les éléments à animer (styles définis en CSS pour éviter le clignotement)
     const animateElements = document.querySelectorAll('.avantage-card, .produit-card, .temoignage-card, .value-card, .timeline-item');
 
     animateElements.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
         observer.observe(el);
     });
-
-    // Ajouter le style pour l'animation
-    const style = document.createElement('style');
-    style.textContent = `
-        .animate-in {
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-        }
-    `;
-    document.head.appendChild(style);
 
     // =============================================
     // LAZY LOADING DES IMAGES
